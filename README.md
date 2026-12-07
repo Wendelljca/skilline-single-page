@@ -31,10 +31,3 @@ skilline-single-page/
 ├── estilo.css   # Estilos da página
 └── imagens/     # Imagens e ícones da página
 ```
-
-## Autor
-
-Wendell Junio Costa Albuquerque — estudante de Ciência da Computação, em busca de estágio em desenvolvimento front-end/web.
-
-- GitHub: https://github.com/Wendelljca
-- LinkedIn: https://www.linkedin.com/in/wendell-junio-704825365/
