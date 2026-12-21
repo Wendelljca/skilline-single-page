@@ -6,7 +6,9 @@ A single-page landing page for a fictional online learning platform, built with 
 
 ## Overview
 
-Skilline is a marketing one-pager for an edtech product. The page walks a visitor from the value proposition to social proof, product pillars, features, integrations, testimonials and news, ending with a newsletter call to action. Everything lives in one HTML document with anchor-based navigation and a single stylesheet. It was built as a course assignment from a client brief.
+Live version: <https://wendelljca.github.io/skilline-single-page/>.
+
+Skilline is a marketing one-pager for an edtech product. The page walks a visitor from the value proposition to social proof, product pillars, features, integrations, testimonials and news, ending with a newsletter call to action. Everything lives in one HTML document with anchor-based navigation and a single stylesheet. The focus is on layout, typography and reusable UI sections in a single HTML file.
 
 ## Page sections
 
@@ -77,6 +79,8 @@ Course project (November 2026) built from a simulated client brief, focused on s
 ## Português
 
 ### Visão geral
+
+Versão publicada: <https://wendelljca.github.io/skilline-single-page/>.
 
 Skilline é uma landing page de marketing para um produto de educação online. A página conduz o visitante da proposta de valor até prova social, pilares do produto, recursos, integrações, depoimentos e notícias, terminando com uma chamada para assinar a newsletter. Tudo está em um único documento HTML, com navegação por âncoras e uma folha de estilos. O projeto foi feito como atividade de curso a partir de um brief de cliente.
 
